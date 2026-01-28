@@ -1,0 +1,11 @@
+postgres:
+  host: 
+  port: 
+  user: 
+  password: 
+  database: 
+redis:
+  host: 
+  port: 
+  password: 
+  database:     
